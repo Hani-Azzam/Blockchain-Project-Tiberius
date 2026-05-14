@@ -1,0 +1,247 @@
+2024-08-18 13:51:00:Initialized defaults.
+2024-08-18 13:51:02:Loaded create_account smart contract(0xc03391b4dFe292DEb403cf489b4744ae2BBD694D).
+2024-08-18 13:51:07:Loaded load_balance smart contract(0x3eFc8113BC7d99aCaADa8A6c541E7e710d56374B).
+2024-08-18 13:51:12:Loaded multi_sig_transaction smart contract(0x36dC68806eD4B82AD7E9d5C77497aB7DDc4CA3e6).
+2024-08-18 13:51:17:Loaded transfer smart contract(0xCfbeC20f8e8D5E87197711E5b4De98f11e0F6053).
+2024-08-18 13:51:22:Loaded pull_money smart contract(0xa82A5cc37Fb36d3908cB2c65d0702c2F933Af873).
+2024-08-18 13:51:22:Saved deployed contracts addresses.
+2024-08-18 13:51:22:Set account manager contract for all contracts.
+2024-08-18 13:51:24:Initialized defaults.
+2024-08-18 14:15:13:Initialized defaults.
+2024-08-18 14:15:15:Loaded create_account smart contract(0x3e264F64de00a87CFAdD252Ffb511e16027fE893).
+2024-08-18 14:15:20:Loaded load_balance smart contract(0x35f7A3051F230c437FD4699f063f8F13ccF6d3Eb).
+2024-08-18 14:15:25:Loaded multi_sig_transaction smart contract(0x7529A047Fa333c811bf82FA122b8a1050F7E19D7).
+2024-08-18 14:15:30:Loaded transfer smart contract(0xFcB776416b0405bB00e0a02b19ec7514E41F5BDb).
+2024-08-18 14:15:35:Loaded pull_money smart contract(0xB9Ff65963Cfa01da1f78e494d2D248b51eA2E3E7).
+2024-08-18 14:15:35:Saved deployed contracts addresses.
+2024-08-18 14:15:35:Set account manager contract for all contracts.
+2024-08-18 14:15:37:Initialized defaults.
+2024-08-18 14:15:40:Loaded create_account smart contract(0x624c774F13973D6222C52CB66be7C72cA7f5C065).
+2024-08-18 14:15:45:Loaded load_balance smart contract(0x4c5e478E3C533F284A7Eb3bC9E3927daf6BaE6e3).
+2024-08-18 14:15:50:Loaded multi_sig_transaction smart contract(0xdacE425d19537EA5CA25e362813fC556cf04bd69).
+2024-08-18 14:15:55:Loaded transfer smart contract(0x05496BB5dEb1Fe2ba00BDc770b7Ed0A9d87deB04).
+2024-08-18 14:16:00:Loaded pull_money smart contract(0x77Cb31AEEda61908d2b78F5808ec237701F925C6).
+2024-08-18 14:16:00:Saved deployed contracts addresses.
+2024-08-18 14:16:00:Set account manager contract for all contracts.
+2024-08-18 14:57:24:Initialized defaults.
+2024-08-18 14:57:24:Loaded contracts from contract_addresses.json file.
+2024-08-18 14:57:25:Loaded create_account smart contract(0x624c774F13973D6222C52CB66be7C72cA7f5C065).
+2024-08-18 14:57:26:Loaded load_balance smart contract(0x4c5e478E3C533F284A7Eb3bC9E3927daf6BaE6e3).
+2024-08-18 14:57:28:Loaded multi_sig_transaction smart contract(0xdacE425d19537EA5CA25e362813fC556cf04bd69).
+2024-08-18 14:57:29:Loaded transfer smart contract(0x05496BB5dEb1Fe2ba00BDc770b7Ed0A9d87deB04).
+2024-08-18 14:57:30:Loaded pull_money smart contract(0x77Cb31AEEda61908d2b78F5808ec237701F925C6).
+2024-08-18 14:57:33:Initialized defaults.
+2024-08-18 14:57:33:Loaded contracts from contract_addresses.json file.
+2024-08-18 14:57:34:Loaded create_account smart contract(0x624c774F13973D6222C52CB66be7C72cA7f5C065).
+2024-08-18 14:57:35:Loaded load_balance smart contract(0x4c5e478E3C533F284A7Eb3bC9E3927daf6BaE6e3).
+2024-08-18 14:57:37:Loaded multi_sig_transaction smart contract(0xdacE425d19537EA5CA25e362813fC556cf04bd69).
+2024-08-18 14:57:38:Loaded transfer smart contract(0x05496BB5dEb1Fe2ba00BDc770b7Ed0A9d87deB04).
+2024-08-18 14:57:39:Loaded pull_money smart contract(0x77Cb31AEEda61908d2b78F5808ec237701F925C6).
+2024-08-18 14:57:47:Successfully created new account(username: paul).
+2024-08-18 14:58:07:Successfully created new account(username: harry).
+2024-08-18 14:58:27:Successfully handled getAllMasterAccounts.
+2024-08-18 14:58:29:Successfully handled getAllMasterAccounts.
+2024-08-18 14:58:33:Successfully handled getAllMasterAccounts.
+2024-08-18 14:58:33:Successfully handled getAllMasterAccounts.
+2024-08-18 14:58:33:Successfully handled getAccountAddress(username: paul).
+2024-08-18 14:58:41:Successfully created new sub account(username: vlad).
+2024-08-18 14:58:48:Successful login(username: vlad).
+2024-08-18 14:58:48:Successfully handled getAccountDetails for account: 0x5796bd7B57089cdbFDD2c63a418389982f679f3d.
+2024-08-18 14:59:12:Successfully handled loadBalance(address: 0x5796bd7B57089cdbFDD2c63a418389982f679f3d, amount: 1000000000000000).
+2024-08-18 14:59:13:Successfully handled getAccountDetails for account: 0x5796bd7B57089cdbFDD2c63a418389982f679f3d.
+2024-08-18 14:59:26:Successfully handled getAllMasterAccounts.
+2024-08-18 14:59:30:Successfully handled getAllMasterAccounts.
+2024-08-18 14:59:31:Successfully handled getAllMasterAccounts.
+2024-08-18 14:59:32:Successfully handled getAllMasterAccounts.
+2024-08-18 14:59:33:Successfully handled getAllMasterAccounts.
+2024-08-18 14:59:34:Successfully handled getAllMasterAccounts.
+2024-08-18 15:00:34:Successfully handled getAllMasterAccounts.
+2024-08-18 15:01:05:Successfully handled getAllMasterAccounts.
+2024-08-18 15:01:06:Successfully handled getAllMasterAccounts.
+2024-08-18 15:01:07:Successfully handled getAllMasterAccounts.
+2024-08-18 15:01:08:Successfully handled getAllMasterAccounts.
+2024-08-18 15:01:09:Successfully handled getAllMasterAccounts.
+2024-08-18 15:01:12:Successfully handled getAllMasterAccounts.
+2024-08-18 15:01:18:Successfully handled getAllMasterAccounts.
+2024-08-18 15:01:18:Successfully handled getAllMasterAccounts.
+2024-08-18 15:01:18:Successfully handled getAccountAddress(username: vlad).
+2024-08-18 15:01:26:Successfully created new sub account(username: saleh).
+2024-08-18 15:01:32:Successful login(username: saleh).
+2024-08-18 15:01:32:Successfully handled getAccountDetails for account: 0xC4075dAa72E5E5f446a811920B4De114589A17CC.
+2024-08-18 15:02:08:Successfully handled getAccountAddress(username: harry).
+2024-08-18 15:02:08:Successfully handled getAccountAddress(username: saleh).
+2024-08-18 15:02:08:Successfully handled getAccountCompany for account: 0xC4075dAa72E5E5f446a811920B4De114589A17CC.
+2024-08-18 15:02:08:Successfully handled getAccountAddress(username: harry).
+2024-08-18 15:02:08:Successfully handled getAccountCompany for account: 0xA598f798d908A34dE135c1A6dc5d911bC53ffEe8.
+2024-08-18 15:02:08:Successfully handled requestTransaction(from: saleh, to:harry, amount: 1100).
+2024-08-18 15:02:23:Successful login(username: vlad).
+2024-08-18 15:02:23:Successfully handled getAccountDetails for account: 0x5796bd7B57089cdbFDD2c63a418389982f679f3d.
+2024-08-18 15:18:28:Initialized defaults.
+2024-08-18 15:18:28:Loaded contracts from contract_addresses.json file.
+2024-08-18 15:18:29:Loaded create_account smart contract(0x624c774F13973D6222C52CB66be7C72cA7f5C065).
+2024-08-18 15:18:30:Loaded load_balance smart contract(0x4c5e478E3C533F284A7Eb3bC9E3927daf6BaE6e3).
+2024-08-18 15:18:32:Loaded multi_sig_transaction smart contract(0xdacE425d19537EA5CA25e362813fC556cf04bd69).
+2024-08-18 15:18:33:Loaded transfer smart contract(0x05496BB5dEb1Fe2ba00BDc770b7Ed0A9d87deB04).
+2024-08-18 15:18:34:Loaded pull_money smart contract(0x77Cb31AEEda61908d2b78F5808ec237701F925C6).
+2024-08-18 15:18:37:Initialized defaults.
+2024-08-18 15:18:37:Loaded contracts from contract_addresses.json file.
+2024-08-18 15:18:38:Loaded create_account smart contract(0x624c774F13973D6222C52CB66be7C72cA7f5C065).
+2024-08-18 15:18:39:Loaded load_balance smart contract(0x4c5e478E3C533F284A7Eb3bC9E3927daf6BaE6e3).
+2024-08-18 15:18:41:Loaded multi_sig_transaction smart contract(0xdacE425d19537EA5CA25e362813fC556cf04bd69).
+2024-08-18 15:18:42:Loaded transfer smart contract(0x05496BB5dEb1Fe2ba00BDc770b7Ed0A9d87deB04).
+2024-08-18 15:18:43:Loaded pull_money smart contract(0x77Cb31AEEda61908d2b78F5808ec237701F925C6).
+2024-08-18 15:18:43:Successful login(username: vlad).
+2024-08-18 15:18:43:Successfully handled getAccountDetails for account: 0x5796bd7B57089cdbFDD2c63a418389982f679f3d.
+2024-08-18 15:19:08:Transaction denied by vlad
+2024-08-18 15:19:09:Successfully handled getAccountDetails for account: 0x5796bd7B57089cdbFDD2c63a418389982f679f3d.
+2024-08-18 15:19:17:Successful login(username: saleh).
+2024-08-18 15:19:17:Successfully handled getAccountDetails for account: 0xC4075dAa72E5E5f446a811920B4De114589A17CC.
+2024-08-18 15:19:33:Successfully handled getAccountAddress(username: harry).
+2024-08-18 15:19:33:Successfully handled getAccountAddress(username: saleh).
+2024-08-18 15:19:33:Successfully handled getAccountCompany for account: 0xC4075dAa72E5E5f446a811920B4De114589A17CC.
+2024-08-18 15:19:33:Successfully handled getAccountAddress(username: harry).
+2024-08-18 15:19:33:Successfully handled getAccountCompany for account: 0xA598f798d908A34dE135c1A6dc5d911bC53ffEe8.
+2024-08-18 15:19:33:Successfully handled requestTransaction(from: saleh, to:harry, amount: 1100).
+2024-08-18 15:19:40:Successfully handled getAccountAddress(username: harry).
+2024-08-18 15:19:40:Successfully handled getAccountAddress(username: saleh).
+2024-08-18 15:19:40:Successfully handled getAccountCompany for account: 0xC4075dAa72E5E5f446a811920B4De114589A17CC.
+2024-08-18 15:19:40:Successfully handled getAccountAddress(username: harry).
+2024-08-18 15:19:40:Successfully handled getAccountCompany for account: 0xA598f798d908A34dE135c1A6dc5d911bC53ffEe8.
+2024-08-18 15:19:40:Successfully handled requestTransaction(from: saleh, to:harry, amount: 1200).
+2024-08-18 15:19:45:Successfully handled getAccountAddress(username: harry).
+2024-08-18 15:19:45:Successfully handled getAccountAddress(username: saleh).
+2024-08-18 15:19:45:Successfully handled getAccountCompany for account: 0xC4075dAa72E5E5f446a811920B4De114589A17CC.
+2024-08-18 15:19:45:Successfully handled getAccountAddress(username: harry).
+2024-08-18 15:19:45:Successfully handled getAccountCompany for account: 0xA598f798d908A34dE135c1A6dc5d911bC53ffEe8.
+2024-08-18 15:19:45:Successfully handled requestTransaction(from: saleh, to:harry, amount: 1300).
+2024-08-18 15:19:53:Successful login(username: vlad).
+2024-08-18 15:19:53:Successfully handled getAccountDetails for account: 0x5796bd7B57089cdbFDD2c63a418389982f679f3d.
+2024-08-18 15:21:39:Initialized defaults.
+2024-08-18 15:21:39:Loaded contracts from contract_addresses.json file.
+2024-08-18 15:21:40:Loaded create_account smart contract(0x624c774F13973D6222C52CB66be7C72cA7f5C065).
+2024-08-18 15:21:41:Loaded load_balance smart contract(0x4c5e478E3C533F284A7Eb3bC9E3927daf6BaE6e3).
+2024-08-18 15:21:42:Loaded multi_sig_transaction smart contract(0xdacE425d19537EA5CA25e362813fC556cf04bd69).
+2024-08-18 15:21:44:Loaded transfer smart contract(0x05496BB5dEb1Fe2ba00BDc770b7Ed0A9d87deB04).
+2024-08-18 15:21:45:Loaded pull_money smart contract(0x77Cb31AEEda61908d2b78F5808ec237701F925C6).
+2024-08-18 15:21:47:Initialized defaults.
+2024-08-18 15:21:47:Loaded contracts from contract_addresses.json file.
+2024-08-18 15:21:48:Loaded create_account smart contract(0x624c774F13973D6222C52CB66be7C72cA7f5C065).
+2024-08-18 15:21:49:Loaded load_balance smart contract(0x4c5e478E3C533F284A7Eb3bC9E3927daf6BaE6e3).
+2024-08-18 15:21:51:Loaded multi_sig_transaction smart contract(0xdacE425d19537EA5CA25e362813fC556cf04bd69).
+2024-08-18 15:21:52:Loaded transfer smart contract(0x05496BB5dEb1Fe2ba00BDc770b7Ed0A9d87deB04).
+2024-08-18 15:21:53:Loaded pull_money smart contract(0x77Cb31AEEda61908d2b78F5808ec237701F925C6).
+2024-08-18 15:21:56:Successful login(username: vlad).
+2024-08-18 15:21:56:Successfully handled getAccountDetails for account: 0x5796bd7B57089cdbFDD2c63a418389982f679f3d.
+2024-08-18 15:23:08:Initialized defaults.
+2024-08-18 15:23:08:Loaded contracts from contract_addresses.json file.
+2024-08-18 15:23:09:Loaded create_account smart contract(0x624c774F13973D6222C52CB66be7C72cA7f5C065).
+2024-08-18 15:23:10:Loaded load_balance smart contract(0x4c5e478E3C533F284A7Eb3bC9E3927daf6BaE6e3).
+2024-08-18 15:23:13:Loaded multi_sig_transaction smart contract(0xdacE425d19537EA5CA25e362813fC556cf04bd69).
+2024-08-18 15:23:14:Loaded transfer smart contract(0x05496BB5dEb1Fe2ba00BDc770b7Ed0A9d87deB04).
+2024-08-18 15:23:15:Loaded pull_money smart contract(0x77Cb31AEEda61908d2b78F5808ec237701F925C6).
+2024-08-18 15:23:18:Initialized defaults.
+2024-08-18 15:23:18:Loaded contracts from contract_addresses.json file.
+2024-08-18 15:23:19:Loaded create_account smart contract(0x624c774F13973D6222C52CB66be7C72cA7f5C065).
+2024-08-18 15:23:20:Loaded load_balance smart contract(0x4c5e478E3C533F284A7Eb3bC9E3927daf6BaE6e3).
+2024-08-18 15:23:22:Loaded multi_sig_transaction smart contract(0xdacE425d19537EA5CA25e362813fC556cf04bd69).
+2024-08-18 15:23:23:Loaded transfer smart contract(0x05496BB5dEb1Fe2ba00BDc770b7Ed0A9d87deB04).
+2024-08-18 15:23:24:Loaded pull_money smart contract(0x77Cb31AEEda61908d2b78F5808ec237701F925C6).
+2024-08-18 15:23:28:Successful login(username: saleh).
+2024-08-18 15:23:28:Successfully handled getAccountDetails for account: 0xC4075dAa72E5E5f446a811920B4De114589A17CC.
+2024-08-18 15:23:35:Successful login(username: vlad).
+2024-08-18 15:23:35:Successfully handled getAccountDetails for account: 0x5796bd7B57089cdbFDD2c63a418389982f679f3d.
+2024-08-18 18:25:49:Initialized defaults.
+2024-08-18 18:25:51:Loaded create_account smart contract(0x2d0a3Fb1A4407C903938356113cEC7677e9a5eC7).
+2024-08-18 18:25:56:Loaded load_balance smart contract(0x40b6f14c536cE0cc64FB1c6C1E98F8d6e6cf9421).
+2024-08-18 18:26:01:Loaded multi_sig_transaction smart contract(0x144f5E7FEbC5fc8D71CE32Ac71bACD9f8f427eDc).
+2024-08-18 18:26:06:Loaded transfer smart contract(0xa7c2Cd41dF76ba04Ba3B903649c4396Ca70C10c7).
+2024-08-18 18:26:11:Loaded pull_money smart contract(0x23948c402b40C5CbaD211E57e99207381030FFD9).
+2024-08-18 18:26:11:Saved deployed contracts addresses.
+2024-08-18 18:26:11:Set account manager contract for all contracts.
+2024-08-18 18:29:47:Initialized defaults.
+2024-08-18 18:29:49:Loaded create_account smart contract(0xEb0D2ff376407a858172A3C026CbC4Fb9cd392F3).
+2024-08-18 18:29:54:Loaded load_balance smart contract(0xBeD2b7bc3370E95dD59C7029D70432f74A188e66).
+2024-08-18 18:29:59:Loaded multi_sig_transaction smart contract(0xa65D4754f221Cf65dA8c466E1150E6e1744c3F1B).
+2024-08-18 18:30:04:Loaded transfer smart contract(0x982Da786cD0E4F8c92f953eCEB8Adf044F67c021).
+2024-08-18 18:30:09:Loaded pull_money smart contract(0x2CCb3358661B9669247f5F244023906A187849B1).
+2024-08-18 18:30:09:Saved deployed contracts addresses.
+2024-08-18 18:30:09:Set account manager contract for all contracts.
+2024-08-18 18:30:11:Initialized defaults.
+2024-08-18 18:30:14:Loaded create_account smart contract(0xe7D11D495d0f09dbF5d9E88B16bceE452468bdF0).
+2024-08-18 18:30:19:Loaded load_balance smart contract(0x4649e373168e9A37D9B0269A4a33397875413b8d).
+2024-08-18 18:30:24:Loaded multi_sig_transaction smart contract(0xB360ea036C7aa18520267AB4ea907a191cfdB8D3).
+2024-08-18 18:30:29:Loaded transfer smart contract(0x00b885c6F2042f7449A170D35Ca077706cD32772).
+2024-08-18 18:30:34:Loaded pull_money smart contract(0x90528b7f4DCbCeC11aD6C201601653FC81169859).
+2024-08-18 18:30:34:Saved deployed contracts addresses.
+2024-08-18 18:30:34:Set account manager contract for all contracts.
+2024-08-18 18:32:21:Invalid login(username: h).
+2024-08-18 18:32:34:Successfully created new account(username: h).
+2024-08-18 18:32:39:Successful login(username: h).
+2024-08-18 18:32:39:Successfully handled getAccountDetails for account: 0x3852cE71F18E5B9C15d3bB5A315f2e3737ae5Ae9.
+2024-08-18 18:41:39:Successfully handled loadBalance(address: 0x3852cE71F18E5B9C15d3bB5A315f2e3737ae5Ae9, amount: 20000).
+2024-08-18 18:41:40:Successfully handled getAccountDetails for account: 0x3852cE71F18E5B9C15d3bB5A315f2e3737ae5Ae9.
+2024-08-18 18:41:55:Successfully handled getAllMasterAccounts.
+2024-08-18 18:41:58:Successfully handled getAllMasterAccounts.
+2024-08-18 18:41:59:Successfully handled getAllMasterAccounts.
+2024-08-18 18:42:00:Successfully handled getAllMasterAccounts.
+2024-08-18 18:42:09:Successfully handled getAllMasterAccounts.
+2024-08-18 18:42:12:Successfully handled getAllMasterAccounts.
+2024-08-18 18:42:19:Successfully handled getAllMasterAccounts.
+2024-08-18 18:42:19:Successfully handled getAllMasterAccounts.
+2024-08-18 18:42:19:Successfully handled getAccountAddress(username: h).
+2024-08-18 18:42:27:Successfully created new sub account(username: c).
+2024-08-18 18:42:31:Successful login(username: c).
+2024-08-18 18:42:31:Successfully handled getAccountDetails for account: 0x653b17e633a1780F3175208c220F94F50d25060e.
+2024-08-18 18:45:36:Initialized defaults.
+2024-08-18 18:45:36:Loaded contracts from contract_addresses.json file.
+2024-08-18 18:45:37:Loaded create_account smart contract(0xe7D11D495d0f09dbF5d9E88B16bceE452468bdF0).
+2024-08-18 18:45:38:Loaded load_balance smart contract(0x4649e373168e9A37D9B0269A4a33397875413b8d).
+2024-08-18 18:45:40:Loaded multi_sig_transaction smart contract(0xB360ea036C7aa18520267AB4ea907a191cfdB8D3).
+2024-08-18 18:45:41:Loaded transfer smart contract(0x00b885c6F2042f7449A170D35Ca077706cD32772).
+2024-08-18 18:45:42:Loaded pull_money smart contract(0x90528b7f4DCbCeC11aD6C201601653FC81169859).
+2024-08-18 18:45:44:Initialized defaults.
+2024-08-18 18:45:44:Loaded contracts from contract_addresses.json file.
+2024-08-18 18:45:45:Loaded create_account smart contract(0xe7D11D495d0f09dbF5d9E88B16bceE452468bdF0).
+2024-08-18 18:45:46:Loaded load_balance smart contract(0x4649e373168e9A37D9B0269A4a33397875413b8d).
+2024-08-18 18:45:48:Loaded multi_sig_transaction smart contract(0xB360ea036C7aa18520267AB4ea907a191cfdB8D3).
+2024-08-18 18:45:49:Loaded transfer smart contract(0x00b885c6F2042f7449A170D35Ca077706cD32772).
+2024-08-18 18:45:50:Loaded pull_money smart contract(0x90528b7f4DCbCeC11aD6C201601653FC81169859).
+2024-08-22 21:01:42:Initialized defaults.
+2024-08-22 21:01:46:Loaded create_account smart contract(0xB9ED20d080DA0Cda2fCb9a3E264EC08a881d8B4E).
+2024-08-22 21:01:51:Loaded load_balance smart contract(0x13DEAce45F2B902555e1e0b6e8841b2CbF45c9E8).
+2024-08-22 21:01:56:Loaded multi_sig_transaction smart contract(0x9A488AC4fDF943380Db2A96C445706F63F864F2B).
+2024-08-22 21:02:01:Loaded transfer smart contract(0xc7A749B355b2025F61BD45C1De0b0669Ddf72eDa).
+2024-08-22 21:02:06:Loaded pull_money smart contract(0xd69cbD2fe683F92280af7ea09fE6a6D342BC15C4).
+2024-08-22 21:02:06:Saved deployed contracts addresses.
+2024-08-22 21:02:06:Set account manager contract for all contracts.
+2024-08-22 21:02:07:Initialized defaults.
+2024-08-22 21:02:11:Loaded create_account smart contract(0x17F07DB18c41390a863A17148df2B38B73FE765A).
+2024-08-22 21:02:16:Loaded load_balance smart contract(0x2f7a48Ca938D88176a2643aEcE060619ac15bc11).
+2024-08-22 21:03:14:Initialized defaults.
+2024-08-22 21:03:16:Loaded create_account smart contract(0x6343CD8613efD9bafc23ceCB5B9a417A3D242583).
+2024-08-22 21:03:21:Loaded load_balance smart contract(0x4d70438F3030D9DeeF501616C1DedDB176107211).
+2024-08-22 21:03:26:Loaded multi_sig_transaction smart contract(0xa8C2Ef198a9154939AE6084d0E71eaeA1C4dEF4F).
+2024-08-22 21:03:31:Loaded transfer smart contract(0xADD53D11FE3a0A9eF480cAdDB9615cF7A1446827).
+2024-08-22 21:03:36:Loaded pull_money smart contract(0x33426498468893A860266b7187E0E8Af5C8E6D94).
+2024-08-22 21:03:36:Saved deployed contracts addresses.
+2024-08-22 21:03:36:Set account manager contract for all contracts.
+2024-08-22 21:03:38:Initialized defaults.
+2024-08-22 21:03:41:Loaded create_account smart contract(0xf067F53E8CE19009E50ac9f4d9d585bc74ad94Fb).
+2024-08-22 21:03:46:Loaded load_balance smart contract(0xD999AbE1A0922aD6B07323A88A101C0434d294c5).
+2024-08-22 21:03:51:Loaded multi_sig_transaction smart contract(0x74CDd3A81730331efa63cE21c259683922831fb6).
+2024-08-22 21:03:56:Loaded transfer smart contract(0xCFc00294Bf77f336a2d69444b7CE35A48713c75d).
+2024-08-22 21:04:05:Initialized defaults.
+2024-08-22 21:04:05:Loaded contracts from contract_addresses.json file.
+2024-08-22 21:04:06:Loaded create_account smart contract(0x6343CD8613efD9bafc23ceCB5B9a417A3D242583).
+2024-08-22 21:04:07:Loaded load_balance smart contract(0x4d70438F3030D9DeeF501616C1DedDB176107211).
+2024-08-22 21:04:09:Loaded multi_sig_transaction smart contract(0xa8C2Ef198a9154939AE6084d0E71eaeA1C4dEF4F).
+2024-08-22 21:04:09:Loaded transfer smart contract(0xADD53D11FE3a0A9eF480cAdDB9615cF7A1446827).
+2024-08-22 21:04:10:Loaded pull_money smart contract(0x33426498468893A860266b7187E0E8Af5C8E6D94).
+2024-08-22 21:04:12:Initialized defaults.
+2024-08-22 21:04:12:Loaded contracts from contract_addresses.json file.
+2024-08-22 21:04:13:Loaded create_account smart contract(0x6343CD8613efD9bafc23ceCB5B9a417A3D242583).
+2024-08-22 21:04:13:Loaded load_balance smart contract(0x4d70438F3030D9DeeF501616C1DedDB176107211).
+2024-08-22 21:04:15:Loaded multi_sig_transaction smart contract(0xa8C2Ef198a9154939AE6084d0E71eaeA1C4dEF4F).
+2024-08-22 21:04:15:Loaded transfer smart contract(0xADD53D11FE3a0A9eF480cAdDB9615cF7A1446827).
+2024-08-22 21:04:16:Loaded pull_money smart contract(0x33426498468893A860266b7187E0E8Af5C8E6D94).
+2024-08-22 21:04:23:Successfully created new account(username: saleh).

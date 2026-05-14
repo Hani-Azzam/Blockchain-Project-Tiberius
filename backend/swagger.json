@@ -1,0 +1,670 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "description": "Block Chain Project",
+    "version": "1.0.6",
+    "title": "DeFi Application",
+    "contact": {
+      "email": "salehhsan3@gmail.com"
+    }
+  },
+  "tags": [
+    {
+      "name": "accounts",
+      "description": "Accounts API",
+      "externalDocs": {
+        "description": "Find out more",
+        "url": "http://swagger.io"
+      }
+    }
+  ],
+  "schemes": [
+    "http"
+  ],
+  "paths": {
+    "/getaccounts": {
+      "get": {
+        "tags": [
+          "accounts"
+        ],
+        "summary": "Get list of all accounts.",
+        "description": "Return a list of all accounts.",
+        "operationId": "getaccounts",
+        "produces": [
+          "application/json"
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful operation - Return accounts",
+            "schema": {
+              "$ref": "#/definitions/accountsResponse"
+            }
+          },
+          "400": {
+            "description": "Bad request - Invalid data",
+            "schema": {
+              "$ref": "#/definitions/errorResponse"
+            }
+          },
+          "403": {
+            "description": "Forbidden - User does not have permission",
+            "schema": {
+              "$ref": "#/definitions/errorResponse"
+            }
+          },
+          "404": {
+            "description": "Not Found - Resource not found",
+            "schema": {
+              "$ref": "#/definitions/errorResponse"
+            }
+          },
+          "500": {
+            "description": "Internal Server Error - Something went wrong on the server side",
+            "schema": {
+              "$ref": "#/definitions/errorResponse"
+            }
+          }
+        }
+      }
+    },
+    "/login": {
+      "post": {
+        "tags": [
+          "accounts"
+        ],
+        "summary": "Log in.",
+        "description": "",
+        "operationId": "login",
+        "produces": [
+          "application/json"
+        ],
+        "consumes": [
+          "application/json"
+        ],
+        "parameters": [
+          {
+            "name": "Account details",
+            "in": "body",
+            "description": "credentials",
+            "required": true,
+            "schema": {
+              "type": "object",
+              "properties": {
+                "username": {
+                  "type": "string"
+                },
+                "password": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful login",
+            "schema": {
+              "$ref": "#/definitions/loginResponse"
+            }
+          },
+          "400": {
+            "description": "Bad request - Invalid input data",
+            "schema": {
+              "$ref": "#/definitions/errorResponse"
+            }
+          },
+          "403": {
+            "description": "Forbidden - User does not have permission",
+            "schema": {
+              "$ref": "#/definitions/errorResponse"
+            }
+          },
+          "404": {
+            "description": "Not Found - Resource not found",
+            "schema": {
+              "$ref": "#/definitions/errorResponse"
+            }
+          },
+          "500": {
+            "description": "Internal Server Error - Something went wrong on the server side",
+            "schema": {
+              "$ref": "#/definitions/errorResponse"
+            }
+          }
+        }
+      }
+    },
+    "/signup": {
+      "post": {
+        "tags": [
+          "accounts"
+        ],
+        "summary": "Create a new account.",
+        "description": "",
+        "operationId": "signup",
+        "produces": [
+          "application/json"
+        ],
+        "consumes": [
+          "application/json"
+        ],
+        "parameters": [
+          {
+            "name": "Account details",
+            "in": "body",
+            "description": "Create a new account",
+            "required": true,
+            "schema": {
+              "type": "object",
+              "properties": {
+                "username": {
+                  "type": "string"
+                },
+                "password": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful sign up",
+            "schema": {
+              "$ref": "#/definitions/signupResponse"
+            }
+          },
+          "400": {
+            "description": "Bad request - Invalid input data",
+            "schema": {
+              "$ref": "#/definitions/errorResponse"
+            }
+          },
+          "403": {
+            "description": "Forbidden - User does not have permission",
+            "schema": {
+              "$ref": "#/definitions/errorResponse"
+            }
+          },
+          "404": {
+            "description": "Not Found - Resource not found",
+            "schema": {
+              "$ref": "#/definitions/errorResponse"
+            }
+          },
+          "500": {
+            "description": "Internal Server Error - Something went wrong on the server side",
+            "schema": {
+              "$ref": "#/definitions/errorResponse"
+            }
+          }
+        }
+      }
+    },
+    "/setbalance": {
+      "post": {
+        "tags": [
+          "accounts"
+        ],
+        "summary": "Set account balance.",
+        "description": "",
+        "operationId": "setbalance",
+        "produces": [
+          "application/json"
+        ],
+        "consumes": [
+          "application/json"
+        ],
+        "parameters": [
+          {
+            "name": "Wallet address and new balance",
+            "in": "body",
+            "description": "Set a new balace",
+            "required": true,
+            "schema": {
+              "type": "object",
+              "properties": {
+                "address": {
+                  "type": "string"
+                },
+                "amount": {
+                  "type": "number",
+                  "format": "int64"
+                }
+              }
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful set balance",
+            "schema": {
+              "$ref": "#/definitions/setbalanceResponse"
+            }
+          },
+          "400": {
+            "description": "Bad request - Address not found / Bad amount",
+            "schema": {
+              "$ref": "#/definitions/errorResponse"
+            }
+          },
+          "403": {
+            "description": "Forbidden - User does not have permission",
+            "schema": {
+              "$ref": "#/definitions/errorResponse"
+            }
+          },
+          "404": {
+            "description": "Not Found - Resource not found",
+            "schema": {
+              "$ref": "#/definitions/errorResponse"
+            }
+          },
+          "500": {
+            "description": "Internal Server Error - Something went wrong on the server side",
+            "schema": {
+              "$ref": "#/definitions/errorResponse"
+            }
+          }
+        }
+      }
+    },
+    "/loadbalance": {
+      "post": {
+        "tags": [
+          "accounts"
+        ],
+        "summary": "Add balance to account.",
+        "description": "",
+        "operationId": "loadbalance",
+        "produces": [
+          "application/json"
+        ],
+        "consumes": [
+          "application/json"
+        ],
+        "parameters": [
+          {
+            "name": "Wallet address and Balance to add",
+            "in": "body",
+            "description": "Load balance",
+            "required": true,
+            "schema": {
+              "type": "object",
+              "properties": {
+                "address": {
+                  "type": "string"
+                },
+                "amount": {
+                  "type": "number",
+                  "format": "int64"
+                }
+              }
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful load balance",
+            "schema": {
+              "$ref": "#/definitions/loadbalanceResponse"
+            }
+          },
+          "400": {
+            "description": "Bad request - Address not found / Bad amount",
+            "schema": {
+              "$ref": "#/definitions/errorResponse"
+            }
+          },
+          "403": {
+            "description": "Forbidden - User does not have permission",
+            "schema": {
+              "$ref": "#/definitions/errorResponse"
+            }
+          },
+          "404": {
+            "description": "Not Found - Resource not found",
+            "schema": {
+              "$ref": "#/definitions/errorResponse"
+            }
+          },
+          "500": {
+            "description": "Internal Server Error - Something went wrong on the server side",
+            "schema": {
+              "$ref": "#/definitions/errorResponse"
+            }
+          }
+        }
+      }
+    },
+    "/getbalance": {
+      "post": {
+        "tags": [
+          "accounts"
+        ],
+        "summary": "Get account balance.",
+        "description": "",
+        "operationId": "getbalance",
+        "produces": [
+          "application/json"
+        ],
+        "consumes": [
+          "application/json"
+        ],
+        "parameters": [
+          {
+            "name": "Address",
+            "in": "body",
+            "description": "Wallet address",
+            "required": true,
+            "schema": {
+              "type": "object",
+              "properties": {
+                "address": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful get balance",
+            "schema": {
+              "$ref": "#/definitions/getbalanceResponse"
+            }
+          },
+          "400": {
+            "description": "Bad request - Address not found",
+            "schema": {
+              "$ref": "#/definitions/errorResponse"
+            }
+          },
+          "403": {
+            "description": "Forbidden - User does not have permission",
+            "schema": {
+              "$ref": "#/definitions/errorResponse"
+            }
+          },
+          "404": {
+            "description": "Not Found - Resource not found",
+            "schema": {
+              "$ref": "#/definitions/errorResponse"
+            }
+          },
+          "500": {
+            "description": "Internal Server Error - Something went wrong on the server side",
+            "schema": {
+              "$ref": "#/definitions/errorResponse"
+            }
+          }
+        }
+      }
+    },
+    "/transfer": {
+      "post": {
+        "tags": [
+          "accounts"
+        ],
+        "summary": "Transfer money from one account to another.",
+        "description": "",
+        "operationId": "transfer",
+        "produces": [
+          "application/json"
+        ],
+        "consumes": [
+          "application/json"
+        ],
+        "parameters": [
+          {
+            "name": "Accounts address and Balace to transfer",
+            "in": "body",
+            "description": "Money/ether to trasfer",
+            "required": true,
+            "schema": {
+              "type": "object",
+              "properties": {
+                "from_address": {
+                  "type": "string"
+                },
+                "to_username": {
+                  "type": "string"
+                },
+                "amount": {
+                  "type": "number",
+                  "format": "int64"
+                }
+              }
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful transfer operation",
+            "schema": {
+              "$ref": "#/definitions/transferResponse"
+            }
+          },
+          "400": {
+            "description": "Bad request - Addresses not found / Bad amount / Insufficient amount",
+            "schema": {
+              "$ref": "#/definitions/errorResponse"
+            }
+          },
+          "403": {
+            "description": "Forbidden - User does not have permission",
+            "schema": {
+              "$ref": "#/definitions/errorResponse"
+            }
+          },
+          "404": {
+            "description": "Not Found - Resource not found",
+            "schema": {
+              "$ref": "#/definitions/errorResponse"
+            }
+          },
+          "500": {
+            "description": "Internal Server Error - Something went wrong on the server side",
+            "schema": {
+              "$ref": "#/definitions/errorResponse"
+            }
+          }
+        }
+      }
+    },
+    "/pullmoney": {
+      "post": {
+        "tags": [
+          "accounts"
+        ],
+        "summary": "Pull money from account.",
+        "description": "",
+        "operationId": "pullmoney",
+        "produces": [
+          "application/json"
+        ],
+        "consumes": [
+          "application/json"
+        ],
+        "parameters": [
+          {
+            "name": "Wallet address and Amount to pull",
+            "in": "body",
+            "description": "Money/ether to pull",
+            "required": true,
+            "schema": {
+              "type": "object",
+              "properties": {
+                "address": {
+                  "type": "string"
+                },
+                "amount": {
+                  "type": "number",
+                  "format": "int64"
+                }
+              }
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful pull operation",
+            "schema": {
+              "$ref": "#/definitions/pullmoneyResponse"
+            }
+          },
+          "400": {
+            "description": "Bad request - Address not found / Bad amount / Insufficient amount",
+            "schema": {
+              "$ref": "#/definitions/errorResponse"
+            }
+          },
+          "403": {
+            "description": "Forbidden - User does not have permission",
+            "schema": {
+              "$ref": "#/definitions/errorResponse"
+            }
+          },
+          "404": {
+            "description": "Not Found - Resource not found",
+            "schema": {
+              "$ref": "#/definitions/errorResponse"
+            }
+          },
+          "500": {
+            "description": "Internal Server Error - Something went wrong on the server side",
+            "schema": {
+              "$ref": "#/definitions/errorResponse"
+            }
+          }
+        }
+      }
+    }
+  },
+  "definitions": {
+    "accountsResponse": {
+      "type": "object",
+      "properties": {
+        "users": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "signupResponse": {
+      "type": "object",
+      "properties": {
+        "request": {
+          "type": "string"
+        },
+        "result": {
+          "type": "boolean"
+        },
+        "response": {
+          "type": "string"
+        }
+      }
+    },
+    "loginResponse": {
+      "type": "object",
+      "properties": {
+        "request": {
+          "type": "string"
+        },
+        "result": {
+          "type": "boolean"
+        },
+        "response": {
+          "type": "string"
+        }
+      }
+    },
+    "setbalanceResponse": {
+      "type": "object",
+      "properties": {
+        "request": {
+          "type": "string"
+        },
+        "result": {
+          "type": "boolean"
+        }
+      }
+    },
+    "getbalanceResponse": {
+      "type": "object",
+      "properties": {
+        "request": {
+          "type": "string"
+        },
+        "result": {
+          "type": "boolean"
+        },
+        "response": {
+          "type": "string"
+        }
+      }
+    },
+    "transferResponse": {
+      "type": "object",
+      "properties": {
+        "request": {
+          "type": "string"
+        },
+        "result": {
+          "type": "boolean"
+        },
+        "response": {
+          "type": "string"
+        }
+      }
+    },
+    "loadbalanceResponse": {
+      "type": "object",
+      "properties": {
+        "request": {
+          "type": "string"
+        },
+        "result": {
+          "type": "boolean"
+        },
+        "response": {
+          "type": "string"
+        }
+      }
+    },
+    "pullmoneyResponse": {
+      "type": "object",
+      "properties": {
+        "request": {
+          "type": "string"
+        },
+        "result": {
+          "type": "boolean"
+        },
+        "response": {
+          "type": "string"
+        }
+      }
+    },
+    "errorResponse": {
+      "type": "object",
+      "properties": {
+        "request": {
+          "type": "string"
+        },
+        "result": {
+          "type": "boolean"
+        },
+        "response": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "externalDocs": {
+    "description": "Find out more about Swagger",
+    "url": "http://swagger.io"
+  }
+}
